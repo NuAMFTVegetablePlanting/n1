@@ -11,9 +11,7 @@
 				function a() {
 					console.log("a");
 					try {
-						window.webkit.messageHandlers.Complete.postMessage({
-							enter: ""
-						});
+						window.webkit.messageHandlers.Complete.postMessage();
 					} catch (e) {}
 				}
 				async function getData() {
